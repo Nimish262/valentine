@@ -1,0 +1,270 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Nimbu ❤️ Batata</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      background: linear-gradient(135deg, #ffdde1, #ee9ca7);
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      height: 100vh;
+      margin: 0;
+    }
+
+    .card {
+      background: white;
+      padding: 30px;
+      border-radius: 15px;
+      width: 90%;
+      max-width: 450px;
+      text-align: left;
+      box-shadow: 0 10px 25px rgba(0,0,0,0.15);
+      position: relative;
+    }
+
+    h1 {
+      text-align: center;
+    }
+
+    p {
+      line-height: 1.5;
+      text-align: center;
+    }
+
+    .options {
+      margin-top: 20px;
+    }
+
+    .option {
+      display: block;
+      width: 100%;
+      padding: 12px;
+      margin: 8px 0;
+      font-size: 15px;
+      border-radius: 10px;
+      border: 1px solid #ddd;
+      background: #f7f7f7;
+      cursor: pointer;
+      text-align: left;
+    }
+
+    .option:hover {
+      background: #ffe4ea;
+    }
+
+    .yes {
+      background-color: #ff4d6d;
+      color: white;
+      border: none;
+      text-align: center;
+    }
+
+    .no {
+      background-color: #ccc;
+      position: absolute;
+      right: 30px;
+    }
+
+    .hidden {
+      display: none;
+    }
+  </style>
+</head>
+
+<body>
+
+<!-- Screen 1 -->
+<div class="card" id="screen1">
+  <h1>Level 10 ❤️</h1>
+  <p>This is not a test.<br>But only <b>Batata</b> can finish it.</p>
+  <div class="options">
+    <button class="option yes" onclick="nextScreen('screen1','screen2')">
+      Start
+    </button>
+  </div>
+</div>
+
+<!-- Screen 2 -->
+<div class="card hidden" id="screen2">
+  <h1>The Beginning</h1>
+  <p>Where did Nimbu & Batata go on their first proper date?</p>
+  <div class="options">
+    <button class="option" onclick="nextScreen('screen2','screen3')">
+      A. Somewhere fancy (definitely not us)
+    </button>
+    <button class="option" onclick="nextScreen('screen2','screen3')">
+      B. PNR, Nashik — chocolate truffle pastry 🍫
+    </button>
+    <button class="option" onclick="nextScreen('screen2','screen3')">
+      C. A place we never went again
+    </button>
+  </div>
+</div>
+
+<!-- Screen 3 -->
+<div class="card hidden" id="screen3">
+  <h1>Before We Were “Us”</h1>
+  <p>What was that one night that quietly started everything?</p>
+  <div class="options">
+    <button class="option" onclick="nextScreen('screen3','screen4')">
+      A. Just another random evening
+    </button>
+    <button class="option" onclick="nextScreen('screen3','screen4')">
+      B. Late-night texting
+    </button>
+    <button class="option" onclick="nextScreen('screen3','screen4')">
+      C. Chocolate cone ice cream 🍦
+    </button>
+  </div>
+</div>
+
+<!-- Screen 4 -->
+<div class="card hidden" id="screen4">
+  <h1>The Promise</h1>
+  <p>What did we do in that small garden near our house?</p>
+  <div class="options">
+    <button class="option" onclick="nextScreen('screen4','screen5')">
+      A. Sit and talk for hours
+    </button>
+    <button class="option" onclick="nextScreen('screen4','screen5')">
+      B. Tie a ribbon on the bench & promise ourselves
+    </button>
+    <button class="option" onclick="nextScreen('screen4','screen5')">
+      C. Pretend we were just friends
+    </button>
+  </div>
+</div>
+
+<!-- Screen 5 -->
+<div class="card hidden" id="screen5">
+  <h1>2018</h1>
+  <p>Before Batata left for Japan, what did she do that meant everything?</p>
+  <div class="options">
+    <button class="option" onclick="nextScreen('screen5','screen6')">
+      A. Tried to stay strong
+    </button>
+    <button class="option" onclick="nextScreen('screen5','screen6')">
+      B. Two white kerchiefs & red handprints
+    </button>
+    <button class="option" onclick="nextScreen('screen5','screen6')">
+      C. All of the above
+    </button>
+  </div>
+</div>
+
+<!-- Screen 6 -->
+<div class="card hidden" id="screen6">
+  <h1>Long Distance</h1>
+  <p>That phase was tough, but we still chose each other.</p>
+  <div class="options">
+    <button class="option" onclick="nextScreen('screen6','screen7')">
+      Continue
+    </button>
+  </div>
+</div>
+
+<!-- Screen 7 -->
+<div class="card hidden" id="screen7">
+  <h1>She Changed More Than She Knows 🍣</h1>
+  <p>Once upon a time, Nimbu was a full desi guy. What did Batata make him love?</p>
+  <div class="options">
+    <button class="option" onclick="nextScreen('screen7','screen8')">
+      A. Still only Indian food
+    </button>
+    <button class="option" onclick="nextScreen('screen7','screen8')">
+      B. Sushi, ramen… and fighting over the last piece 😌
+    </button>
+    <button class="option" onclick="nextScreen('screen7','screen8')">
+      C. “I’ll just taste” (biggest lie ever)
+    </button>
+  </div>
+</div>
+
+<!-- Screen 8 -->
+<div class="card hidden" id="screen8">
+  <h1>True Story</h1>
+  <p>
+    From “I don’t eat this” to “don’t touch my last sushi.”<br><br>
+    This is what loving Batata for 10 years does to a man 💕
+  </p>
+  <div class="options">
+    <button class="option" onclick="nextScreen('screen8','screen9')">
+      Continue
+    </button>
+  </div>
+</div>
+
+<!-- Screen 9 -->
+<div class="card hidden" id="screen9">
+  <h1>January 2025</h1>
+  <p>Goa wasn’t just a trip. It was the best one we’ve had.</p>
+  <div class="options">
+    <button class="option" onclick="nextScreen('screen9','screen10')">
+      Continue
+    </button>
+  </div>
+</div>
+
+<!-- Screen 10 -->
+<div class="card hidden" id="screen10">
+  <h1>Different Phases. Different Places.</h1>
+  <p>
+    But somehow… it was always Nimbu & Batata.<br><br>
+    Turns out, Nimbu and Batata were always meant to go together.<br>
+    Who knew food could predict love 😌
+  </p>
+  <div class="options">
+    <button class="option" onclick="nextScreen('screen10','screen11')">
+      One last thing…
+    </button>
+  </div>
+</div>
+
+<!-- Screen 11 -->
+<div class="card hidden" id="screen11">
+  <h1>So Batata…</h1>
+  <p>
+    Will you be my Valentine? ❤️<br><br>
+    <i>I dare you to click “No”.</i>
+  </p>
+  <div class="options">
+    <button class="option yes" onclick="nextScreen('screen11','screen12')">
+      YES 💖
+    </button>
+    <button class="option no" id="noBtn">
+      NO 🙄
+    </button>
+  </div>
+</div>
+
+<!-- Screen 12 -->
+<div class="card hidden" id="screen12">
+  <h1>Always You 💕</h1>
+  <p>
+    Same Batata.<br>
+    Same Nimbu.<br>
+    Same choice.<br><br>
+    Every year.
+  </p>
+</div>
+
+<script>
+  function nextScreen(current, next) {
+    document.getElementById(current).classList.add("hidden");
+    document.getElementById(next).classList.remove("hidden");
+  }
+
+  const noBtn = document.getElementById("noBtn");
+
+  noBtn.addEventListener("mouseover", () => {
+    const x = Math.random() * 150 - 75;
+    const y = Math.random() * 150 - 75;
+    noBtn.style.transform = `translate(${x}px, ${y}px)`;
+  });
+</script>
+
+</body>
+</html>
